@@ -1,0 +1,31 @@
+config,run,accuracy
+A1: Initial encoding only,0,86.15492464072906
+"A2: Successive stages, fixed uniform weights",0,86.61058534875569
+"A3: Successive stages, trainable weights (fixed circuit)",0,86.54048370136698
+A4: Successive stages without entanglement,0,80.02103049421662
+A5: Reduced orbit depth,0,86.47038205397827
+A6: Complete QuantumFeatureOrbit,0,85.94461969856292
+A1: Initial encoding only,1,86.15492464072906
+"A2: Successive stages, fixed uniform weights",1,86.6806869961444
+"A3: Successive stages, trainable weights (fixed circuit)",1,86.61058534875569
+A4: Successive stages without entanglement,1,80.23133543638275
+A5: Reduced orbit depth,1,86.3652295828952
+A6: Complete QuantumFeatureOrbit,1,86.33017875920083
+A1: Initial encoding only,2,86.15492464072906
+"A2: Successive stages, fixed uniform weights",2,86.29512793550649
+"A3: Successive stages, trainable weights (fixed circuit)",2,86.40028040658956
+A4: Successive stages without entanglement,2,79.70557308096741
+A5: Reduced orbit depth,2,86.22502628811776
+A6: Complete QuantumFeatureOrbit,2,86.29512793550649
+A1: Initial encoding only,3,86.15492464072906
+"A2: Successive stages, fixed uniform weights",3,86.43533123028391
+"A3: Successive stages, trainable weights (fixed circuit)",3,86.57553452506134
+A4: Successive stages without entanglement,3,80.02103049421662
+A5: Reduced orbit depth,3,86.50543287767263
+A6: Complete QuantumFeatureOrbit,3,86.33017875920083
+A1: Initial encoding only,4,86.15492464072906
+"A2: Successive stages, fixed uniform weights",4,86.33017875920083
+"A3: Successive stages, trainable weights (fixed circuit)",4,86.3652295828952
+A4: Successive stages without entanglement,4,80.02103049421662
+A5: Reduced orbit depth,4,86.29512793550649
+A6: Complete QuantumFeatureOrbit,4,86.57553452506134

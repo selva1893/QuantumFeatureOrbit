@@ -1,0 +1,43 @@
+{
+  "dataset": "banknote",
+  "csv": null,
+  "runs": 5,
+  "T": 4,
+  "epochs": 50,
+  "alpha": 0.05,
+  "lr": 0.05,
+  "skip_ablation": false,
+  "skip_robustness": false,
+  "quick": false,
+  "out": "results",
+  "n_qubits": 4,
+  "encoding_rounds": 1,
+  "trainable_circuit_params": 48,
+  "aggregation_weights": 5,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "split": {
+    "train": {
+      "total": 960,
+      "class0": 533,
+      "class1": 427
+    },
+    "val": {
+      "total": 206,
+      "class0": 114,
+      "class1": 92
+    },
+    "test": {
+      "total": 206,
+      "class0": 115,
+      "class1": 91
+    }
+  },
+  "torch": "2.14.1+cpu",
+  "simulator": "exact statevector (PyTorch, complex128)"
+}

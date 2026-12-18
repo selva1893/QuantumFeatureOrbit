@@ -1,0 +1,7 @@
+config,mean,std
+A1: Initial encoding only,86.15492464072906,0.0
+"A2: Successive stages, fixed uniform weights",86.47038205397827,0.169915172008982
+"A3: Successive stages, trainable weights (fixed circuit)",86.49842271293376,0.10916517001330038
+A4: Successive stages without entanglement,80.0,0.18810245867505518
+A5: Reduced orbit depth,86.37223974763407,0.11730249232865296
+A6: Complete QuantumFeatureOrbit,86.29512793550649,0.22579913646556896

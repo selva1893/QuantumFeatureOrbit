@@ -1,0 +1,31 @@
+config,run,accuracy
+A1: Initial encoding only,0,100.0
+"A2: Successive stages, fixed uniform weights",0,100.0
+"A3: Successive stages, trainable weights (fixed circuit)",0,100.0
+A4: Successive stages without entanglement,0,100.0
+A5: Reduced orbit depth,0,100.0
+A6: Complete QuantumFeatureOrbit,0,100.0
+A1: Initial encoding only,1,100.0
+"A2: Successive stages, fixed uniform weights",1,100.0
+"A3: Successive stages, trainable weights (fixed circuit)",1,100.0
+A4: Successive stages without entanglement,1,100.0
+A5: Reduced orbit depth,1,100.0
+A6: Complete QuantumFeatureOrbit,1,100.0
+A1: Initial encoding only,2,100.0
+"A2: Successive stages, fixed uniform weights",2,100.0
+"A3: Successive stages, trainable weights (fixed circuit)",2,100.0
+A4: Successive stages without entanglement,2,100.0
+A5: Reduced orbit depth,2,100.0
+A6: Complete QuantumFeatureOrbit,2,100.0
+A1: Initial encoding only,3,100.0
+"A2: Successive stages, fixed uniform weights",3,100.0
+"A3: Successive stages, trainable weights (fixed circuit)",3,100.0
+A4: Successive stages without entanglement,3,100.0
+A5: Reduced orbit depth,3,100.0
+A6: Complete QuantumFeatureOrbit,3,100.0
+A1: Initial encoding only,4,100.0
+"A2: Successive stages, fixed uniform weights",4,100.0
+"A3: Successive stages, trainable weights (fixed circuit)",4,100.0
+A4: Successive stages without entanglement,4,100.0
+A5: Reduced orbit depth,4,100.0
+A6: Complete QuantumFeatureOrbit,4,100.0

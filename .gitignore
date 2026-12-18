@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Local copies of the datasets (downloaded automatically)
+magic04.data
+data_banknote_authentication.txt
+*.zip
+
+# Editors / OS
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
