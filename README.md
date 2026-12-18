@@ -35,7 +35,7 @@ If the automatic download fails, download the zip from the page above, unzip it 
 Requires Python 3.10–3.12.
 
 ```bash
-git clone https://github.com/<your-username>/QuantumFeatureOrbit.git
+git clone https://github.com/selva1893/QuantumFeatureOrbit.git
 cd QuantumFeatureOrbit
 python -m venv venv
 source venv/bin/activate          # Windows: venv\Scripts\activate
