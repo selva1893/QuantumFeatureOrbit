@@ -1,0 +1,31 @@
+split,model,accuracy
+0,QFO (proposed),100.0
+0,Trainable Quantum Kernel,99.51456310679612
+0,Standard Quantum-Kernel SVM,100.0
+0,SVM (RBF),100.0
+0,Random Forest,99.51456310679612
+0,XGBoost,99.51456310679612
+1,QFO (proposed),100.0
+1,Trainable Quantum Kernel,100.0
+1,Standard Quantum-Kernel SVM,100.0
+1,SVM (RBF),100.0
+1,Random Forest,99.51456310679612
+1,XGBoost,100.0
+2,QFO (proposed),100.0
+2,Trainable Quantum Kernel,100.0
+2,Standard Quantum-Kernel SVM,100.0
+2,SVM (RBF),100.0
+2,Random Forest,98.54368932038835
+2,XGBoost,98.54368932038835
+3,QFO (proposed),100.0
+3,Trainable Quantum Kernel,100.0
+3,Standard Quantum-Kernel SVM,100.0
+3,SVM (RBF),100.0
+3,Random Forest,99.02912621359224
+3,XGBoost,99.51456310679612
+4,QFO (proposed),100.0
+4,Trainable Quantum Kernel,100.0
+4,Standard Quantum-Kernel SVM,99.51456310679612
+4,SVM (RBF),100.0
+4,Random Forest,99.51456310679612
+4,XGBoost,99.51456310679612

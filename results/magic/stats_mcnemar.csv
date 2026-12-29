@@ -1,0 +1,6 @@
+run,comparator,qfo_only_correct,comparator_only_correct,mcnemar_p
+0,XGBoost,73,152,1.5007108473870467e-07
+1,XGBoost,73,141,3.8935995461321246e-06
+2,XGBoost,75,144,3.6307473827520983e-06
+3,XGBoost,76,144,5.3262521348636385e-06
+4,XGBoost,78,139,4.164645253647069e-05

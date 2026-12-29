@@ -1,0 +1,22 @@
+{
+  "dataset": "banknote",
+  "csv": null,
+  "runs": 5,
+  "T": 4,
+  "epochs": 50,
+  "alpha": 0.05,
+  "betas": [
+    0.05,
+    0.2
+  ],
+  "parts": [
+    "reg",
+    "noent",
+    "robust",
+    "kalign",
+    "splits"
+  ],
+  "out": "results_extra",
+  "synthetic": false,
+  "n_qubits": 4
+}

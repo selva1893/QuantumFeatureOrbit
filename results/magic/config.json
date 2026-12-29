@@ -1,0 +1,43 @@
+{
+  "dataset": "magic",
+  "csv": null,
+  "runs": 5,
+  "T": 4,
+  "epochs": 50,
+  "alpha": 0.1,
+  "lr": 0.05,
+  "skip_ablation": false,
+  "skip_robustness": false,
+  "quick": false,
+  "out": "results",
+  "n_qubits": 5,
+  "encoding_rounds": 2,
+  "trainable_circuit_params": 60,
+  "aggregation_weights": 5,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "split": {
+    "train": {
+      "total": 13314,
+      "class0": 4682,
+      "class1": 8632
+    },
+    "val": {
+      "total": 2853,
+      "class0": 1003,
+      "class1": 1850
+    },
+    "test": {
+      "total": 2853,
+      "class0": 1003,
+      "class1": 1850
+    }
+  },
+  "torch": "2.14.1+cpu",
+  "simulator": "exact statevector (PyTorch, complex128)"
+}

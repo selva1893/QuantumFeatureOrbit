@@ -1,0 +1,6 @@
+run,comparator,qfo_only_correct,comparator_only_correct,mcnemar_p
+0,SVM (RBF),0,0,1.0
+1,SVM (RBF),0,0,1.0
+2,SVM (RBF),0,0,1.0
+3,SVM (RBF),0,0,1.0
+4,SVM (RBF),0,0,1.0
